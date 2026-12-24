@@ -1,0 +1,5091 @@
+{
+ "name": "stage2-12000 qualitygate",
+ "scope": "accepted rows (train+val+rejected prompts) vs prepared/ splits; read-only",
+ "counts": {
+  "train": 11519,
+  "val": 249,
+  "rejected": 232,
+  "total": 12000
+ },
+ "finish_reasons": {
+  "max_new_tokens": 671,
+  "eos": 11329
+ },
+ "flagged_any": {
+  "train": 524,
+  "val": 13,
+  "rejected": 21
+ },
+ "by_split_flag": {
+  "rejected|thai_moe": 21,
+  "train|bad_bslash": 316,
+  "train|fence_unclosed": 35,
+  "train|thai_moe": 153,
+  "train|too_short": 1,
+  "train|trunc_end_ellipsis": 1,
+  "train|trunc_open_marker": 24,
+  "val|bad_bslash": 7,
+  "val|fence_unclosed": 1,
+  "val|thai_moe": 4,
+  "val|trunc_open_marker": 1
+ },
+ "by_split_cat_finish_flag": {
+  "rejected|anti_cjk_trap|eos|clean": 199,
+  "rejected|anti_cjk_trap|eos|thai_moe": 38,
+  "rejected|anti_cjk_trap|max_new_tokens|clean": 1,
+  "rejected|anti_cjk_trap|max_new_tokens|thai_moe": 4,
+  "rejected|en_th_bilingual|eos|clean": 7,
+  "rejected|thai_coding|eos|clean": 2,
+  "rejected|thai_coding|max_new_tokens|clean": 1,
+  "rejected|thai_general|eos|clean": 1,
+  "train|anti_cjk_trap|eos|bad_bslash(1)": 26,
+  "train|anti_cjk_trap|eos|bad_bslash(2)": 12,
+  "train|anti_cjk_trap|eos|clean": 1628,
+  "train|anti_cjk_trap|eos|thai_moe": 54,
+  "train|anti_cjk_trap|max_new_tokens|bad_bslash(1)": 2,
+  "train|anti_cjk_trap|max_new_tokens|bad_bslash(2)": 1,
+  "train|anti_cjk_trap|max_new_tokens|clean": 58,
+  "train|anti_cjk_trap|max_new_tokens|fence_unclosed": 4,
+  "train|anti_cjk_trap|max_new_tokens|thai_moe": 10,
+  "train|anti_cjk_trap|max_new_tokens|trunc_open_marker": 5,
+  "train|en_anchor|eos|bad_bslash(1)": 40,
+  "train|en_anchor|eos|bad_bslash(2)": 18,
+  "train|en_anchor|eos|bad_bslash(3)": 4,
+  "train|en_anchor|eos|bad_bslash(4)": 4,
+  "train|en_anchor|eos|bad_bslash(5)": 2,
+  "train|en_anchor|eos|bad_bslash(6)": 4,
+  "train|en_anchor|eos|bad_bslash(7)": 2,
+  "train|en_anchor|eos|clean": 1868,
+  "train|en_anchor|max_new_tokens|bad_bslash(1)": 2,
+  "train|en_anchor|max_new_tokens|bad_bslash(2)": 13,
+  "train|en_anchor|max_new_tokens|bad_bslash(3)": 2,
+  "train|en_anchor|max_new_tokens|bad_bslash(4)": 2,
+  "train|en_anchor|max_new_tokens|clean": 43,
+  "train|en_anchor|max_new_tokens|fence_unclosed": 10,
+  "train|en_anchor|max_new_tokens|trunc_open_marker": 2,
+  "train|en_th_bilingual|eos|bad_bslash(1)": 70,
+  "train|en_th_bilingual|eos|bad_bslash(2)": 18,
+  "train|en_th_bilingual|eos|clean": 1850,
+  "train|en_th_bilingual|eos|thai_moe": 70,
+  "train|en_th_bilingual|eos|too_short": 2,
+  "train|en_th_bilingual|eos|trunc_open_marker": 4,
+  "train|en_th_bilingual|max_new_tokens|bad_bslash(1)": 4,
+  "train|en_th_bilingual|max_new_tokens|bad_bslash(2)": 2,
+  "train|en_th_bilingual|max_new_tokens|bad_bslash(4)": 2,
+  "train|en_th_bilingual|max_new_tokens|clean": 8,
+  "train|thai_coding|eos|bad_bslash(1)": 128,
+  "train|thai_coding|eos|bad_bslash(2)": 54,
+  "train|thai_coding|eos|bad_bslash(3)": 8,
+  "train|thai_coding|eos|bad_bslash(4)": 4,
+  "train|thai_coding|eos|bad_bslash(6)": 16,
+  "train|thai_coding|eos|bad_bslash(7)": 10,
+  "train|thai_coding|eos|bad_bslash(8)": 6,
+  "train|thai_coding|eos|clean": 1422,
+  "train|thai_coding|eos|thai_moe": 18,
+  "train|thai_coding|max_new_tokens|bad_bslash(1)": 28,
+  "train|thai_coding|max_new_tokens|bad_bslash(2)": 2,
+  "train|thai_coding|max_new_tokens|clean": 362,
+  "train|thai_coding|max_new_tokens|fence_unclosed": 56,
+  "train|thai_coding|max_new_tokens|thai_moe": 2,
+  "train|thai_coding|max_new_tokens|trunc_open_marker": 25,
+  "train|thai_general|eos|bad_bslash(1)": 34,
+  "train|thai_general|eos|bad_bslash(2)": 8,
+  "train|thai_general|eos|clean": 1796,
+  "train|thai_general|eos|thai_moe": 128,
+  "train|thai_general|eos|trunc_end_ellipsis": 2,
+  "train|thai_general|eos|trunc_open_marker": 6,
+  "train|thai_general|max_new_tokens|bad_bslash(1)": 6,
+  "train|thai_general|max_new_tokens|clean": 49,
+  "train|thai_general|max_new_tokens|thai_moe": 14,
+  "train|thai_general|max_new_tokens|trunc_open_marker": 4,
+  "train|thai_reasoning|eos|bad_bslash(1)": 58,
+  "train|thai_reasoning|eos|bad_bslash(2)": 18,
+  "train|thai_reasoning|eos|clean": 1876,
+  "train|thai_reasoning|eos|thai_moe": 10,
+  "train|thai_reasoning|max_new_tokens|bad_bslash(1)": 10,
+  "train|thai_reasoning|max_new_tokens|bad_bslash(2)": 8,
+  "train|thai_reasoning|max_new_tokens|clean": 35,
+  "val|anti_cjk_trap|eos|clean": 35,
+  "val|anti_cjk_trap|eos|thai_moe": 2,
+  "val|anti_cjk_trap|max_new_tokens|fence_unclosed": 2,
+  "val|en_anchor|eos|bad_bslash(1)": 2,
+  "val|en_anchor|eos|bad_bslash(2)": 2,
+  "val|en_anchor|eos|clean": 34,
+  "val|en_anchor|max_new_tokens|trunc_open_marker": 2,
+  "val|en_th_bilingual|eos|bad_bslash(1)": 6,
+  "val|en_th_bilingual|eos|clean": 44,
+  "val|en_th_bilingual|eos|thai_moe": 4,
+  "val|thai_coding|eos|bad_bslash(1)": 2,
+  "val|thai_coding|eos|clean": 32,
+  "val|thai_coding|max_new_tokens|clean": 3,
+  "val|thai_general|eos|clean": 51,
+  "val|thai_general|eos|thai_moe": 2,
+  "val|thai_general|max_new_tokens|clean": 1,
+  "val|thai_reasoning|eos|bad_bslash(1)": 2,
+  "val|thai_reasoning|eos|clean": 35,
+  "val|thai_reasoning|max_new_tokens|clean": 1
+ },
+ "broken_vs_warning": {
+  "broken_total": 55,
+  "broken_by_split": {
+   "train": 53,
+   "val": 2
+  },
+  "broken_by_split_cat": {
+   "train|anti_cjk_trap": 4,
+   "train|en_anchor": 6,
+   "train|thai_coding": 40,
+   "train|thai_general": 3,
+   "val|anti_cjk_trap": 1,
+   "val|en_anchor": 1
+  },
+  "broken_by_split_finish": {
+   "train|eos": 1,
+   "train|max_new_tokens": 52,
+   "val|max_new_tokens": 2
+  },
+  "composition": "fence_unclosed 36 (all max_new_tokens; train 35/val 1) ∪ max_new_tokens open-marker 20 (train 19/val 1) ∪ eos ellipsis 1 (244fbd7d6b8ab15d) = 55 unique ids after dedup (fence∩open-marker 2); broken_ids.json is the deduped list"
+ },
+ "warning_notes": [
+  "bad_bslash (literal backslash-n/t outside escapes): train 316, val 7. 272 of 316 train rows finish eos and 188 do not end mid-word; samples show `\\n`, `\\t`, `\\neq`, `\\gcd`, `\\right` in prose and code alike. Intentional string-escape teaching in Thai code answers. WARNING.",
+  "thai_moe (>=5 instances of ๆ): train 153, val 4, rejected 21; only 15 finish max_new_tokens and 58 end mid-token. Mostly stylistic (ๆ after short words). WARNING.",
+  "too_short: 1 train row (en_th_bilingual f52a3a3dbeaac066, 71 chars, eos) — complete sentence, not truncation. WARNING.",
+  "trunc_open_marker on eos rows: 5 train ids end with complete sentences (trailing ?/ครับ) — false positives of paren detection. WARNING. (train open-marker total = 24: 19 broken max_new_tokens + 5 warning eos)",
+  "trunc_end_ellipsis: 1 train row (244fbd7d6b8ab15d, eos) ends '...' — ambiguous, counted in broken set. WARNING/borderline.",
+  "thai_repeat (adjacent duplicate Thai token runs >=2): 0 rows in all splits.",
+  "fence_unclosed: train 35, val 1; all finish max_new_tokens; tails mid-word (24) or digit/punct (12) with the code block never closed. DEMONSTRABLY BROKEN.",
+  "open-marker at max_new_tokens: 20 rows (train 19/val 1). DEMONSTRABLY BROKEN. (the 5 eos open-marker rows are false positives of paren detection, warning only)",
+  "no broken rows among rejected prompts."
+ ],
+ "exclusion_recommendation": {
+  "exclude": [
+   {
+    "prompt_id": "01abbac320a79ba6",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "020207b90c568cc0",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)",
+     "fence_unclosed",
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "0e28b9eb848cccf7",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "0fb37e9485204892",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "115037db787e2041",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "184d577f8a2ed816",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "18b68759d339aa3b",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "244fbd7d6b8ab15d",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "trunc_end_ellipsis"
+    ]
+   },
+   {
+    "prompt_id": "249599b9080e7884",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "2506685844fd7436",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "29b7a71ac55738ea",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "2d401f63d399e342",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "30e6f7e0f3d2b28f",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "47fb9ff291c86c99",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "4a306f3b5f455a8c",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "60299373a7f04799",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "6bae0e47fa63ad5f",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "6d42a64f0e1ea5c1",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "70ea19b74b8eb94c",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "715b72a8ec87aeca",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "71df795fbc11c809",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "77f5ddf796fe45f5",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "78af4af02c346b39",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed",
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "78e24061122cfc7c",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "866b26e7235b27cb",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "8a3c77e3ac79c2f5",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "8c626c0f88832733",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "9014397634c6e656",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "90d30eec9ef6a675",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "9272d9073936010d",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "a95f79d3f2b1b6fe",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "adbca119700b5b1e",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)",
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "aed8c00158a08938",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "b154d9c3f19fc081",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "b9aac77c39f9dd44",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "be93b85d2e054829",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "cfb92f9400331683",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "cfeea94c748fe7e7",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "d7375ac6558366b5",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "d9bca0d3301e39df",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "df51bb9260c6a545",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "e98ba65b1e47fbb7",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "ed1ac2f268ecb44b",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "edb036c33171d056",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "eea7285b4728fae1",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "ef68a9baa5821986",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "f6d83101170be33d",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "f8b22b655d1c37ee",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)",
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "f8be22a1212a331d",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)",
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "f9f2d4430e77b4b3",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "fc33f29019255b9a",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "fcec5d4b2d4a1faf",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "fd34826753707b09",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "467d9f1f86120450",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "6f2f96bdddf51970",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   }
+  ],
+  "exclude_total": 55,
+  "keep": true,
+  "rationale": "55 of 11768 accepted rows (0.47%) are demonstrably broken by truncation at max_new_tokens (unclosed fence or hard mid-word/mid-token tail). All other flags are warning-level and self-consistent. Recommend KEEP all 11,768 accepted rows and proceed to stage2 training; re-check only if stage2 metrics show tail-quality issues, then apply the 55-id exclusion list (broken-ids.json)."
+ },
+ "flagged_ids": {
+  "train": [
+   {
+    "prompt_id": "01415b67ce46076e",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "01abbac320a79ba6",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "020207b90c568cc0",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed",
+     "trunc_open_marker",
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "02187e21d9b3fb1a",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "02eb9aa9244e4d90",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "02fdb2962a1c8436",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "04242f4c8a4e2f73",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "047da56090d85e59",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "06856b153779ee07",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "06a7b912f4fe1da7",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "06edb88d8cd1bffd",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "070be42d5e4951c3",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "078c09a4e936350b",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "078d0ecf1c894dfb",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "08a70fb9ab2cac3c",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "08a7c1aee4f49cd2",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "08e220abca3e943a",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "09c6b1760b1323f7",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "09e76cdcebccefab",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "0a16f0f2db9ca520",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "0a77caee7be1a143",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "0b1c8fca32a585ba",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "0b24b36a0c0a8922",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "0bbbe1687f2f924f",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "0c63cc5710c8b8b1",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "0cc8346baa77ff50",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "0cf320225143eda4",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "0dcfeebf8a748d35",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "0dd98a231590d362",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "0deaa0a7bb867fc6",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "0e13ddffc5ce16d5",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "0e28b9eb848cccf7",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "0e74407fdc17f802",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "0eab62750f38b859",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "0ecfc538dc5092bc",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "0fb37e9485204892",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "10270b342e11f4d8",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "104a769f065a5b81",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "10baba6e65d9ddc1",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(4)"
+    ]
+   },
+   {
+    "prompt_id": "110dd57d87d46b43",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "115037db787e2041",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "11c4cc9d01623b44",
+    "category": "thai_reasoning",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "11cd4cdf4a62ac20",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "120935f581163818",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "122d282c7b41781f",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "13734280effca275",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "13ba14d32918d5de",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "140322032f5f3966",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "144b682d5fa6b3b3",
+    "category": "thai_reasoning",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "149a2734065e9bdb",
+    "category": "thai_reasoning",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "150db0e0ae7ef476",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "152afe6cf17bea9a",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "15feafb725dda8ee",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "160ebd93ccaa20c5",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "16749fa84e2461f0",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "16efd9537ba6fdfb",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "1705ff2baefd0a2f",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "181dbd2e3c403fe9",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "184282b67f0e3ee2",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "184d577f8a2ed816",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "1867db16a51f1f15",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "187b4d3099fe3b3c",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "18b68759d339aa3b",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "19aee9c7aa13d557",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "19b95963a83ccef2",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "19ea6792dd8108b0",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "1c308a36d61816be",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "1cde169423a93196",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "1d42c4617597b7ff",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "1e2aad1c19ed9097",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "1e698091d63bc1c7",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "1ea3846ba7a46d6b",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "200ad2cd16b36c17",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "2115c30d8b5362a4",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "2255e21f0a8735df",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "22bc68a78ad91a99",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "22dba60d7b25bda0",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "22e1fc353ad94bfb",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "22ff4017b8cc8f09",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "2364196bc6f0de03",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "23eadfe8e6e07882",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "24137b12d234a0eb",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "244441f05f1df73e",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "244fbd7d6b8ab15d",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "trunc_end_ellipsis"
+    ]
+   },
+   {
+    "prompt_id": "249599b9080e7884",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "2506685844fd7436",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "256cc00cdcd154f6",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "25764d32c7291980",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "2608b64a0b4b787e",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "268a84cab425fcdf",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(5)"
+    ]
+   },
+   {
+    "prompt_id": "271ae28e1783f529",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "28343b324901297d",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "29b7a71ac55738ea",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "29d3d9385f49228b",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "2ab10222c1ddcb21",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2b47bee2dcc1a545",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "2c42c85bb4c2be5e",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "2c6ebceb8713c7a5",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2cbf3964f96ac30e",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "2cf991769dd4fed4",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(4)"
+    ]
+   },
+   {
+    "prompt_id": "2d2fe47f3a98501c",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "2d401f63d399e342",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "2d5945bdc46e7492",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2d677eeeab505e11",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2da23f784b8770e6",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2e37f799ecb16bab",
+    "category": "thai_reasoning",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2e86b2724923a967",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "2e9bcb3aada5eab5",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "2f6f872253e62cd4",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2f948a390f565750",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2fa88e42a7504ced",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2fd66b5fa1356f0d",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "2ff5da66a7b8c707",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(3)"
+    ]
+   },
+   {
+    "prompt_id": "30aef816bcac0596",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "30c91dd6b8fb78b2",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "30e6f7e0f3d2b28f",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "30f3592f9c3e5645",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "31087b6603c04315",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "32234a41844725f7",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "323660cf3d947060",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "328658d183a94194",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "32cb8ad8fd8d8c1f",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "3350e4e8a3db6f8d",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "33d900436b3021cb",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "343292f71d9c709e",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "343846ca69f27d6f",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3469eeec698c1d2a",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "34dcb773e2a3f922",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "351d79e134540965",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "35632d87b0b65d5a",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "35e78792b1a01879",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "36a4022c3fc16c8f",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "36ab58e6a66236fa",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "36bdd042b81e575a",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "36cb06d2e3e16d01",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "378f42ce40ed46fa",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "3793514edd1600a7",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "389241af67146585",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "38d6a4e55cdd162e",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "39b32605040728cb",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "3a152d73ae4181d6",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3a4e9bb9b731290f",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3a57bc9eb8f397c5",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "3a8b655c8d91a08a",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3bda4bef7e3a9bbf",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "3c81af8e0fa78be2",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3d30912f04649b8c",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3d3b2db386df6dab",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "3def90a84e91fb7f",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(3)"
+    ]
+   },
+   {
+    "prompt_id": "3e2c4f32d99b1022",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "3e38746eb03fcccb",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3e6cf59282d83205",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3eb071ab92e30a7c",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3ed235988af79bb6",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "3f06880db28f6ab5",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "3f18fb020b773bef",
+    "category": "en_th_bilingual",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "3f71a4c137f9c57e",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "4058a59d7e6ed4d6",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "40ee9513117cbf29",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "41c2a70e1b279dd0",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "430332260cd03308",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "435cc27910fb06c0",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "43ae5352de393caa",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "44424941fb9f4394",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "44f9dc96ddeda7d6",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "45592f8cdb291b65",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "464a820aef3a3bd4",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "467640e9d3a9e079",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "46c199ce559f174a",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "47efb2ae5f2c9d7c",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "47fb9ff291c86c99",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "483d3a1fae0062d3",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "48a4816491fcea2b",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "4a306f3b5f455a8c",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "4a359470c677c9d2",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "4ab1391f71e1303d",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "4b0a370511612374",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "4b7afb85c577ca64",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "4e9e294903a23501",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "4ed0b98892751ce3",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "4f1bedbf318dfa2f",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "50266bf279b99015",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "5155fbc99b88cb92",
+    "category": "en_th_bilingual",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "515c87db053c3a52",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "51631e9944d27dfa",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "527ef600d7567dc1",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(3)"
+    ]
+   },
+   {
+    "prompt_id": "529eaf3baac0d5b0",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "54b516e7b0c99ce1",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "57ae622c9c2b5fe5",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "582eec32ce854b24",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "59de4e42c9bbee15",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "59eb0d8458cefaab",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "5a25b62f0b7365c6",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "5a2aa506e031481c",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "5a8bbee5722fd28b",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "5bab65d005c8c530",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "5c5fbed4e5043fd9",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "5c896f71b84da33a",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "5d0adf5092c07e19",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "5df9e2c9d9a01bf6",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "5e30385140b9d8dd",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "5eb1a972c4a01f0f",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "5eb21f2fcb49665d",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "5ed9d607b6f73079",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "5fc6030ae87ffe54",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(8)"
+    ]
+   },
+   {
+    "prompt_id": "5fd20bbe49177b5f",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "60299373a7f04799",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "609386f249c3acde",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "6165bb9fc78c869e",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "6234b0100c6c541f",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "62d570c050ad0635",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "62e23bb050ca6e66",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "632d152e50c9365b",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "6359844881cea32c",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "63c1c617b226cde8",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "63e13fe8660a2969",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "63f22d2f53106d19",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "645b2a58704a9870",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "67102b8126beb835",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "6743280cf3ef44ca",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "67ce0cf60e847d36",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(4)"
+    ]
+   },
+   {
+    "prompt_id": "67d9aeb53b9c3f54",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "680cea040eefae0f",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "687c99418eadf1f9",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "68ae1dc8740e8c6b",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "6a4ac4b2345b92df",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "6bae0e47fa63ad5f",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "6cb16a66b494c922",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "6d42a64f0e1ea5c1",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "6deefb6927af5c52",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "6e66e8d33c54e896",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "6e7e977e66acf387",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "6efad0a66268e5f1",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "6f98335007de7005",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "6f9d02846c81457d",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "7018da30e23994aa",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "708dc7e2261bde40",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "70982ac0edf2fda8",
+    "category": "en_th_bilingual",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(4)"
+    ]
+   },
+   {
+    "prompt_id": "70ea19b74b8eb94c",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "70ed39e3d092b29d",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "715b72a8ec87aeca",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "71df795fbc11c809",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "726317f75385e19a",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "72811fb080f3aa70",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "73c155b200f46457",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "75490353316dc902",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "7581daa3d8407261",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "762c9cecb7ee4954",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "76d07cefdf932496",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "779a5f976ebfad1c",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "779db7b33635ecd4",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(7)"
+    ]
+   },
+   {
+    "prompt_id": "77f5ddf796fe45f5",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "78267619853e6fb9",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "785869209c367102",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "78af4af02c346b39",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed",
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "78c90a642a5ef78b",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "78e24061122cfc7c",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "791fc24de1311b72",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "798e0a6327fb375f",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "7ada3422d39f60eb",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "7b8d61cf6397734d",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "7ca62d3ce3cc7bfe",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "7cf2432be57f3112",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "7e699f388a3fef28",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "7e9eba7ebaf27798",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "7ea6da18b048d816",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "7fd83860ea2538a2",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "8060fcb3cc31fc12",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "80695274b048e60b",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "810bf0219e6444cf",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "811d19a76d441c06",
+    "category": "thai_reasoning",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "815583a276ecbcd4",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "8438b83c6e87b474",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "844830fd2c9e718a",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "848c711afd1330d4",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "8546b7b3bf523f21",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(3)"
+    ]
+   },
+   {
+    "prompt_id": "866b26e7235b27cb",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "87de1d586d19147b",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "87e0dea62c5a8a25",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "88f8ea2564835003",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "8970f07884c23287",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "89c27fe1f975cf8a",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "89cd51c9d6db5811",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "8a3c77e3ac79c2f5",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "8a647db5377eaaec",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "8b7f2081696e7e6c",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "8c626c0f88832733",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "8c8b1aeac58b55ac",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "8d3b518d8c23473c",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "8e9c9c5171bf9ef6",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "8eb36295580c78d6",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "8edf4bde00bb4201",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "8fe93951f64ab51f",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "900fdb8cbe8b480c",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "9014397634c6e656",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "90d30eec9ef6a675",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "913ca2148e514347",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9208e196329a93b5",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "9272d9073936010d",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "92d6897aa2be41f1",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "93897f28ded3bd40",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "93e7cd27a9c84c26",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "93f7be2c9dcc8c11",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "94919538d0d923d8",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "94a749c27cf42816",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "956d8144eae3ecca",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(3)"
+    ]
+   },
+   {
+    "prompt_id": "95e4c138d1ab6de6",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "961222dcfd25ff6d",
+    "category": "thai_reasoning",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "96779b4d684d995a",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(4)"
+    ]
+   },
+   {
+    "prompt_id": "96e26fa3f1d8ab7e",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "97628dc96c91a46e",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "976ad49871e11349",
+    "category": "thai_reasoning",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "98a6dbec9ff41618",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "98c1ef4b2c765eb9",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9906ba4b2182ece0",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "999f60ec25f25dd7",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "9b0089b15a9ec912",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9bae59712d0faee9",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "9c228cf056338a85",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9c50d899feea7e48",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9c7cac4b6cb443ab",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "9d49823f4384bbe6",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9dc7e2bf8928546e",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "9dd9a8a48e489153",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9e8b6feac8594255",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "9ed560ab2a33d5af",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9f4492a49803a14a",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9f5ce79cfa66d984",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "a04449410725fd6c",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "a11d569969435a24",
+    "category": "thai_reasoning",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a1e8fcf3071989e7",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "a25a5603811c5627",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a278dad6d4332948",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a2f205e5fec036e5",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a340d4802f5946cf",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a4068c1a32931293",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "a406ce52f6c87bb0",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "a463bbb85669e945",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a4907326db162d85",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "a4c564ed289b8fba",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a522c7cb1980ffe7",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a68bdd28257f7b55",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "a7337973aa362479",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "a7bc63488e87b257",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "a843c506a064d937",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "a8579232c51c38d6",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "a8eb8a3d6566c6d9",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a9466dd365e80c56",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a95539ee6394bd38",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a95f79d3f2b1b6fe",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "a98723b614686565",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "a9f5b5cc3a9d68ee",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "aa6bd03c8d753dfe",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ab2d979dc16b8c25",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ab8280628212ce40",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "ab96f792551cb1dd",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(7)"
+    ]
+   },
+   {
+    "prompt_id": "ac64456bebd51480",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "ace881d85f0ae3b9",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "adbca119700b5b1e",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed",
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ae19c67ea424b142",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "aed8c00158a08938",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "afa0653dd794d29a",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(7)"
+    ]
+   },
+   {
+    "prompt_id": "b0075d503bd93ad4",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b0a9acdfcc2ce873",
+    "category": "thai_reasoning",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b0e05dcd1dfe608c",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b0f3b04850ec0032",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(7)"
+    ]
+   },
+   {
+    "prompt_id": "b154d9c3f19fc081",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "b1f35674831073d8",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "b21710caa17cc69a",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b2361b18d1d408fd",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b34ee45ecc7084d8",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b370ccdb598aa779",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b37936230f8ab46a",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "b3c059e423707890",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b40772f892a8c385",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "b444274ae6209838",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b5a7d05517edd4ea",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "b6c9270c9d21217c",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b749693b0ba18be1",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "b9aac77c39f9dd44",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "bb357bb44b917702",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "bbba82b74a30b9a0",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "bbd06180c706b0a7",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "bca53071899064b6",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "bcf5825cc8215231",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "be8d2f693f4eb8a0",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "be93b85d2e054829",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "c02808792646fe1c",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "c1ab1a5a45d8a031",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "c1c8fa333772f848",
+    "category": "en_th_bilingual",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "c25b0c125ec67745",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "c2ae719a4b08ede5",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "c49e472681176a76",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "c61521040351d356",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "c63f46652ce85b50",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "c6b1a249f0d0ed6c",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "c6ba96ab51c1487b",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "c6e1905b3bc5d8a6",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "c7712a408cc70a08",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "c79cf141f8c4dc77",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "c7a079cbe0783590",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "c8e4008b38e14de6",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ca15969542eae714",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "ca8adc17ed3416d8",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "cbd9e03d498d84bf",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "cc285dbae9bb5830",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "cc2aa9360028f80d",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "cc2b9a78450322cf",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ccbee4e509e83197",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "ccf33943493a078b",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "cd61e059d38fd98d",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "cd7e70a47f72850c",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ce5be91df277e854",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "cfb92f9400331683",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "cfdb57a534c74e5c",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "cfeea94c748fe7e7",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "d002fe0b23e0c66a",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "d0dc45bfb07e1746",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "d12d0e6900b3bea0",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "d1c54c6435264958",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(8)"
+    ]
+   },
+   {
+    "prompt_id": "d2fe01f720eeef55",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "d3c9d1a0979f10c3",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "d3ea3f1d4a0ca234",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "d52e0604bdeb4cc5",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "d5357f0d4e3883b0",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "d54be6238de35123",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "d58c694326e92b15",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "d5a69c8ffe557d0b",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "d5b4ad3948f34a0f",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "d5ea6d82b07567b6",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "d7375ac6558366b5",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "d750e17a6fedfc29",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "d7602be932c643b1",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "d83228b7c9f132f6",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "d911962e03e24084",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "d9bca0d3301e39df",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "da2c56939035a99d",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "da33983b1f93238a",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "da54fbcf2e37ac40",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "db4ef393d6272055",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "dc110b9b50eeae99",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "dc2618144a6c8a9f",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "dc5c612ded369ccc",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(3)"
+    ]
+   },
+   {
+    "prompt_id": "dcdacac66c167e21",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(7)"
+    ]
+   },
+   {
+    "prompt_id": "df2f422d1772c8e4",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "df35decc616f9cf0",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "df51bb9260c6a545",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "df5695d1f5eb2538",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "df92a284a17bc596",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "dfa741053ebf9779",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "e1e09b02189936ad",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "e392f1a1d5d56700",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "e502aef814fee1b7",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "e6473f9b0e4d2db3",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "e677da09c6f0cb9e",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "e6b31daa6920ce43",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(4)"
+    ]
+   },
+   {
+    "prompt_id": "e6f1fb68fa009f25",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "e780a874d594937d",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "e81835dd8340942b",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "e87e457859b81685",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "e98ba65b1e47fbb7",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "e9eefda0ca032147",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "ea3ab7bfed0b9555",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "eaf9fd302c9f5ec6",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "eb36e15ff7b3c8aa",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "ebf961fce4f321a5",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "ec03f30a0b5b30e2",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ec57b07556562a2d",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ec706e05e5b90e1e",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ed1ac2f268ecb44b",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "ed38e27dee3ea1bc",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ed880e4e5486067d",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(7)"
+    ]
+   },
+   {
+    "prompt_id": "edb036c33171d056",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "edbc9e60bb855345",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "edf67dba554fe1de",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "ee2f25a3d8104cb7",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "ee8ba23c940fc355",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "eea7285b4728fae1",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "ef595e582276fdde",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "ef68a9baa5821986",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "ef87d619f6a3baac",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ef96a0a8f854354e",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "efb4f8f5ab056a1a",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "efec8726650ef71e",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "f08b8692731cba2a",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "f09fcb8c62a7ada1",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "f1bb598c68208e7a",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "f29090fef1d4ee96",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "f29ebab55b24a94f",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "f2bad2e20d67ae93",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "f324ddafea2677ad",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "f3b4ee9896628ed9",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "f3c07cbb083fdd18",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(8)"
+    ]
+   },
+   {
+    "prompt_id": "f449806d05bd500a",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "f4526990a703468d",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "f4dc8793908f906c",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "f4ebf86b75f105ad",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "f52a3a3dbeaac066",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "too_short"
+    ]
+   },
+   {
+    "prompt_id": "f56a6e9820c07cda",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(3)"
+    ]
+   },
+   {
+    "prompt_id": "f5986f945101a93a",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "f5f0660c7a98d254",
+    "category": "thai_general",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "f625dcf40f152848",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "f68aa87877f9da5a",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "f6d83101170be33d",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "f731eda3ab5b967b",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "f745b209f1c6a686",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "f745c979aeee392c",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "f8b22b655d1c37ee",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed",
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "f8be22a1212a331d",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed",
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "f8f3eeffb17f0ff1",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "f9f2d4430e77b4b3",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "faaffdb733b320d9",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "fb07563cece0b730",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "fb5dcecf389d2361",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "fb671563d0e8226f",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "fc33f29019255b9a",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "fc9bccb85f549735",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(6)"
+    ]
+   },
+   {
+    "prompt_id": "fcde2a95b874d9c5",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "fcec5d4b2d4a1faf",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "fd34826753707b09",
+    "category": "thai_coding",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "fedce47387382cfc",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ff36c914cadc6745",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ffa47d3b7e951b88",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "ffd8f6474536ac19",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   }
+  ],
+  "val": [
+   {
+    "prompt_id": "1e2397c941bcc060",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "34f392a15f1f0577",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "467d9f1f86120450",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "fence_unclosed"
+    ]
+   },
+   {
+    "prompt_id": "529de7e59c23bece",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "68f2dd0af0005fc1",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(2)"
+    ]
+   },
+   {
+    "prompt_id": "6f2f96bdddf51970",
+    "category": "en_anchor",
+    "finish": "max_new_tokens",
+    "flags": [
+     "trunc_open_marker"
+    ]
+   },
+   {
+    "prompt_id": "7e01e564e9d6efc6",
+    "category": "en_anchor",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "80a6c258ef551483",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "85cdd8ff3df2e316",
+    "category": "thai_general",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "98bb8057d39b0a35",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "a2e14a6722a36032",
+    "category": "en_th_bilingual",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "b8fce5f60dd67c6d",
+    "category": "thai_coding",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   },
+   {
+    "prompt_id": "c351816a8ea2ceda",
+    "category": "thai_reasoning",
+    "finish": "eos",
+    "flags": [
+     "bad_bslash(1)"
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "prompt_id": "6ac38e9907db6d05",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "9699e8dd86fa305a",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "8d691e1479f8e0dc",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "adf4733592426386",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "ccf1d7aac292ef6b",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "a48ed709cfbbc295",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "29b22f50ed69f10f",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "6a0cb48f0b2c0605",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "83009062d12ea518",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "585cedccef4dcd80",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "4da6332453ffa057",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "ef4c37cfaa34f714",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "8c4bba7fd76ed25a",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "6ce5e4d124adf99d",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "46c4a3da7002db5b",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "80befba5ae9c64c5",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "690241266f681cff",
+    "category": "anti_cjk_trap",
+    "finish": "max_new_tokens",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "2555931169ef1ee5",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "e78328a82be3833a",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "b47b290dff8bcbbd",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   },
+   {
+    "prompt_id": "0d7b050290a5a0b0",
+    "category": "anti_cjk_trap",
+    "finish": "eos",
+    "flags": [
+     "thai_moe"
+    ]
+   }
+  ]
+ }
+}

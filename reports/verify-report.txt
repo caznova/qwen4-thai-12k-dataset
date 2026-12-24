@@ -1,0 +1,7 @@
+VERIFY OK
+source_files=6005 copied_identical=6005 added=['data/stage1/train.jsonl', 'data/stage1/val.jsonl']
+parts=6000
+planned=12000 accepted=11768 rejected=232 train=11519 val=249
+disjoint=True union_equals_accepted=True rejected_excluded=True deterministic_rule=True
+row_keys=['category', 'generation', 'messages', 'prompt_id', 'source']
+mask_sha256=a392d1ac4da48f3a1cfece3ea4dae35c79460f90c8cb37a0fac763211beb1f19 vocab_size=248320 suppress_count=113740

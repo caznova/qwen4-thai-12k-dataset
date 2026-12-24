@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "read_only": true,
+  "drive_dir": "/Users/acaz/work/qwen4-thai-uptrain-work/stage2-12000/prepared",
+  "stage1_dir": "/Users/acaz/work/qwen4-thai-uptrain-work/stage2-12000/prepared/data/stage1",
+  "vocab_mask": {
+    "path": "/Users/acaz/work/qwen4-thai-uptrain-work/stage2-12000/prepared/artifacts/vocab_mask.json",
+    "sha256": "a392d1ac4da48f3a1cfece3ea4dae35c79460f90c8cb37a0fac763211beb1f19",
+    "vocab_size": 248320,
+    "suppress_count": 113740,
+    "keep_count": 134580
+  },
+  "teacher": {
+    "model": "google/gemma-4-31B-it",
+    "quantization": "nf4",
+    "mock": false,
+    "source": "builtin"
+  },
+  "counts": {
+    "planned": 12000,
+    "completed": 12000,
+    "accepted": 11768,
+    "rejected": 232,
+    "train": 11519,
+    "val": 249,
+    "parts": 6000
+  },
+  "not_verified": [
+    "human_thai_quality",
+    "tokenizer_label_alignment",
+    "gpu_memory_fit",
+    "checkpoint_resume_integrity"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "completed": 12000,
+  "accepted": 11768,
+  "rejected": 232,
+  "rejected_by_reason": {
+    "forbidden_scripts": 232
+  },
+  "teacher_model": "google/gemma-4-31B-it",
+  "teacher_quantization": "nf4",
+  "updated_at": "2026-12-18T19:09:06.254441+00:00"
+}
